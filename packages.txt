@@ -1,0 +1,4 @@
+neovim
+build-essential
+tmux
+xclip
