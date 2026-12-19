@@ -3,9 +3,7 @@
 ### インストール
 
 ```
-sudo apt install git
+sudo apt install -y git
 git clone https://github.com/yt2b/dotfiles
-cd ./dotfiles
-chmod +x ./install.sh
-bash ./install.sh
+bash ./dotfiles/install.sh
 ```
